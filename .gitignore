@@ -1,0 +1,8 @@
+.check/
+dist/
+QuickReplyChecks/
+*.exe
+*.pdb
+diagnostic.txt
+library.xml*
+images/
